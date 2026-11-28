@@ -11,7 +11,7 @@
       },
       "products": [
         {
-          "@id": "pkg:golang/golang.org/x/crypto@v0.56.0"
+          "@id": "pkg:golang/golang.org/x/crypto@v0.59.0"
         }
       ],
       "status": "not_affected",
