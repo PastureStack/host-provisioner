@@ -1,0 +1,1794 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_not_affected",
+  "reviewedAt": "2026-11-29",
+  "package": {
+    "name": "linux-libc-dev",
+    "version": "7.0.0-44.44",
+    "architecture": "amd64",
+    "purl": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04",
+    "archiveUrl": "https://security.ubuntu.com/ubuntu/pool/main/l/linux/linux-libc-dev_7.0.0-44.44_amd64.deb",
+    "archiveSHA256": "b1bd69037483894be260e934503e8c99debebb6d622e3d5010e79fea4108ee43",
+    "ownedFilesSHA256": "e6d7a9265f509a184ac1423c0f8be6c5da4ecadc00b1a7b4797b779c28963b10",
+    "ownedFileCount": 1041,
+    "elfCount": 0,
+    "officialInReleaseSha256": "607cd429e1511d31e082d60f107632d4f7774a7d006aff4ce1cadb32c911a84f"
+  },
+  "scope": "Disposable Ubuntu builder package only; no runtime or host-kernel applicability statement.",
+  "entries": [
+    {
+      "cve": "CVE-2022-50240",
+      "severity": "HIGH",
+      "title": "android: binder: stop saving a pointer to the VMA",
+      "programFiles": [
+        "drivers/android/binder_alloc.c",
+        "drivers/android/binder_alloc.h",
+        "drivers/android/binder_alloc_selftest.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2022/50xxx/CVE-2022-50240.json",
+      "cnaSha256": "a9efe408f15503529c18ce9ac53d37b390d441e220c8825c3d146411259c6bda",
+      "ubuntuUrl": "https://git.launchpad.net/ubuntu-cve-tracker/plain/active/CVE-2022-50240",
+      "ubuntuSha256": "ecac6315fc26d3dfa6dfa4c7e277c49633cb264af26f39e6c6bb0aea87dcd168",
+      "ubuntuBinaryExcluded": true
+    },
+    {
+      "cve": "CVE-2025-40190",
+      "severity": "HIGH",
+      "title": "ext4: guard against EA inode refcount underflow in xattr update",
+      "programFiles": [
+        "fs/ext4/xattr.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/40xxx/CVE-2025-40190.json",
+      "cnaSha256": "7788f374f4838ddd052b6d684da23ef5f7457b34e084c3aa33dc754560de986a",
+      "ubuntuUrl": "https://git.launchpad.net/ubuntu-cve-tracker/plain/active/CVE-2025-40190",
+      "ubuntuSha256": "242b88656fa77706e47e969ccab3492c127d4441ca7c1fcafb15a26ecbaa452b",
+      "ubuntuBinaryExcluded": true
+    },
+    {
+      "cve": "CVE-2026-100081",
+      "severity": "HIGH",
+      "title": "xen-netback: defer xenvif_mcast_addr_list_free()",
+      "programFiles": [
+        "drivers/net/xen-netback/interface.c",
+        "drivers/net/xen-netback/xenbus.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/100xxx/CVE-2026-100081.json",
+      "cnaSha256": "9fd2fc58dcc73cfd6edc8b4fd1f29b8989e7ce1790e176ce90e4f1833c838fab",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-68103",
+      "severity": "HIGH",
+      "title": "drm/amdgpu: reject mapping a reserved doorbell to a new queue",
+      "programFiles": [
+        "drivers/gpu/drm/amd/amdgpu/amdgpu_userq.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/68xxx/CVE-2026-68103.json",
+      "cnaSha256": "1da44bac6aa887df2721b04083977d3f50f5046fa1dc68b9ab97ee2be2d0a0e2",
+      "ubuntuUrl": "https://git.launchpad.net/ubuntu-cve-tracker/plain/active/CVE-2026-68103",
+      "ubuntuSha256": "d020954b9a885d795f545096e4821301e1fa0e35bf54f37c00f4041341f05e25",
+      "ubuntuBinaryExcluded": true
+    },
+    {
+      "cve": "CVE-2026-72198",
+      "severity": "HIGH",
+      "title": "ntfs: reject non-resident records for resident-only attributes",
+      "programFiles": [
+        "fs/ntfs/attrib.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/72xxx/CVE-2026-72198.json",
+      "cnaSha256": "bc3f7f0e3f66c08e15b94b93692860623bd01484d1d5255eae15eab3f18f1692",
+      "ubuntuUrl": "https://git.launchpad.net/ubuntu-cve-tracker/plain/active/CVE-2026-72198",
+      "ubuntuSha256": "945211ae7839af0294bbd80345d3d6f6b9efa98d7fddcdb0b0c14983cdf1734e",
+      "ubuntuBinaryExcluded": true
+    },
+    {
+      "cve": "CVE-2026-74578",
+      "severity": "HIGH",
+      "title": "crypto: algif_skcipher - force synchronous processing on trees without ctx->state",
+      "programFiles": [
+        "crypto/algif_skcipher.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/74xxx/CVE-2026-74578.json",
+      "cnaSha256": "0b7f3fb861d70111737832b4fc1eda9bf01871a6e35d35458bce1c152e8d8f66",
+      "ubuntuUrl": "https://git.launchpad.net/ubuntu-cve-tracker/plain/active/CVE-2026-74578",
+      "ubuntuSha256": "44a83fdd6eeb0455ce89d9187e6ff0b6da99c67b4b39462d761b1838f1fc4105",
+      "ubuntuBinaryExcluded": true
+    },
+    {
+      "cve": "CVE-2026-89805",
+      "severity": "HIGH",
+      "title": "drm/pagemap: Fix folio allocation fallback and use-after-put",
+      "programFiles": [
+        "drivers/gpu/drm/drm_pagemap.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89805.json",
+      "cnaSha256": "0f0b5538af0e22f22d6e89f3b0ac0b15e67b3dcfc6b010401965fe455dd1aed8",
+      "ubuntuUrl": "https://git.launchpad.net/ubuntu-cve-tracker/plain/active/CVE-2026-89805",
+      "ubuntuSha256": "2decf1145ba2c1a4bcf5dea263c2a4d17f907b09a9f324ddd4855caabf88488c",
+      "ubuntuBinaryExcluded": false
+    },
+    {
+      "cve": "CVE-2026-98376",
+      "severity": "HIGH",
+      "title": "bpf: Use array_map_meta_equal for percpu array inner map replacement",
+      "programFiles": [
+        "kernel/bpf/arraymap.c",
+        "tools/testing/selftests/bpf/prog_tests/percpu_array_inner_map.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/98xxx/CVE-2026-98376.json",
+      "cnaSha256": "29dd445f768c2bbda896bc88d369c14071bced9cb5f19e087a0479c797ff58c0",
+      "ubuntuUrl": "https://git.launchpad.net/ubuntu-cve-tracker/plain/active/CVE-2026-98376",
+      "ubuntuSha256": "2c89787da7c104c7914c73cd9ed34f358dd21455fa34ee6c94dbe1090f967cec",
+      "ubuntuBinaryExcluded": false
+    },
+    {
+      "cve": "CVE-2026-98420",
+      "severity": "HIGH",
+      "title": "ksmbd: follow SMB2 session expiration semantics",
+      "programFiles": [
+        "fs/smb/server/connection.c",
+        "fs/smb/server/connection.h",
+        "fs/smb/server/mgmt/user_session.c",
+        "fs/smb/server/mgmt/user_session.h",
+        "fs/smb/server/proc.c",
+        "fs/smb/server/server.c",
+        "fs/smb/server/smb2pdu.c",
+        "fs/smb/server/smb2pdu.h",
+        "fs/smb/server/stats.h"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/98xxx/CVE-2026-98420.json",
+      "cnaSha256": "3e3ab49b4a599ec52b4d75840b2c66a2c70599be78a32235791a26a59bfbaf83",
+      "ubuntuUrl": "https://git.launchpad.net/ubuntu-cve-tracker/plain/active/CVE-2026-98420",
+      "ubuntuSha256": "76dee045dc63e865988cacec84b0596b7aa47d84c2c6c563a7b6f9aff1e957c6",
+      "ubuntuBinaryExcluded": false
+    },
+    {
+      "cve": "CVE-2026-98869",
+      "severity": "HIGH",
+      "title": "bpf: Infer zext_dst based on static register liveness analysis",
+      "programFiles": [
+        "include/linux/bpf_verifier.h",
+        "kernel/bpf/fixups.c",
+        "kernel/bpf/liveness.c",
+        "kernel/bpf/verifier.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/98xxx/CVE-2026-98869.json",
+      "cnaSha256": "c02a775ef3ddc87806bf9293385f6624ccd8a09cfcef058e388766033f98d4aa",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-98890",
+      "severity": "HIGH",
+      "title": "wifi: libertas: reject short monitor TX frames",
+      "programFiles": [
+        "drivers/net/wireless/marvell/libertas/tx.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/98xxx/CVE-2026-98890.json",
+      "cnaSha256": "acfc7fdd02025a9ee0848e92e2cf609ade8a8484b4b0a26c21e0765ef7ecbd12",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99239",
+      "severity": "HIGH",
+      "title": "Bluetooth: L2CAP: refuse __l2cap_chan_add if chan already has conn",
+      "programFiles": [
+        "net/bluetooth/l2cap_core.c",
+        "net/bluetooth/l2cap_sock.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99239.json",
+      "cnaSha256": "85d73aa5aa624b67f13fdf89bc38e2984ee1665b2dd697adeedb004c23824c6b",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99260",
+      "severity": "HIGH",
+      "title": "ntfs: fix resident conversion in ntfs_new_attr_flags",
+      "programFiles": [
+        "fs/ntfs/ea.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99260.json",
+      "cnaSha256": "ae846cd8eacd8e851527bb8ec7d8bebba20c6642c1015b1d73073e43e4de8d63",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99270",
+      "severity": "HIGH",
+      "title": "tcp: Fix potential UAF in reqsk_timer_handler().",
+      "programFiles": [
+        "net/ipv4/inet_connection_sock.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99270.json",
+      "cnaSha256": "d542501f78be590e33e58a028ee162d1c886c161794404b94769a8a30e6b3d9a",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99272",
+      "severity": "HIGH",
+      "title": "smb: client: validate the data area in SMB2_read()",
+      "programFiles": [
+        "fs/smb/client/smb2pdu.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99272.json",
+      "cnaSha256": "2b8cb29b4760a02ac24cbaf80058f52616133390a4cac5313981a95630806a56",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99274",
+      "severity": "HIGH",
+      "title": "smb: client: fix fiemap wild read on empty truncated response",
+      "programFiles": [
+        "fs/smb/client/smb2ops.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99274.json",
+      "cnaSha256": "f834347da1dca8cba3ee8d7bf6e6e675ef8909c70a6876654ba898c414806b8e",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99275",
+      "severity": "HIGH",
+      "title": "smb: client: reject short SESSION_SETUP responses",
+      "programFiles": [
+        "fs/smb/client/smb2misc.c",
+        "fs/smb/client/smb2pdu.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99275.json",
+      "cnaSha256": "a93d6eee468285cecf9390ae5dcf9c81f1d1c7157b04de7c8f68ddff683a7880",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99282",
+      "severity": "HIGH",
+      "title": "net/sched: sch_teql: fix use-after-free on lower qdisc drop",
+      "programFiles": [
+        "net/sched/sch_teql.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99282.json",
+      "cnaSha256": "23a84ae947cc9e2a03a2ec6c6b697a8f00cd47376e4e243a8f48ef07ef6d5331",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99287",
+      "severity": "CRITICAL",
+      "title": "xen-netback: Zero out sring pointers on unmap",
+      "programFiles": [
+        "drivers/net/xen-netback/netback.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99287.json",
+      "cnaSha256": "4493bbb6f26902f7567ecd438077a9c1f41c22089555efdc4c4ff1a30daa13fe",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99288",
+      "severity": "HIGH",
+      "title": "inet: reject unhashed sockets during established lookups",
+      "programFiles": [
+        "net/ipv4/inet_connection_sock.c",
+        "net/ipv4/inet_hashtables.c",
+        "net/ipv4/syncookies.c",
+        "net/ipv4/tcp_input.c",
+        "net/ipv6/inet6_hashtables.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99288.json",
+      "cnaSha256": "8e46be4e814c37f91945427fc97e7c70257463a3e3298cdc8eda9e9e29aeb2ef",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99290",
+      "severity": "HIGH",
+      "title": "ksmbd: fix use-after-free after a failed durable reconnect",
+      "programFiles": [
+        "fs/smb/server/smb2pdu.c",
+        "fs/smb/server/vfs_cache.c",
+        "fs/smb/server/vfs_cache.h"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99290.json",
+      "cnaSha256": "c8e9128e8e9bb63dd3062061aac5e0ed86111b63dc3e125f3bcfd4b8ff1b946b",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99292",
+      "severity": "HIGH",
+      "title": "smb: client: fix slab-out-of-bounds write in id_mode_to_cifs_acl()",
+      "programFiles": [
+        "fs/smb/client/cifsacl.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99292.json",
+      "cnaSha256": "c349bed7c9b5d7e673621ebc723701c95d2670079f9dba21cc681101993eb027",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99295",
+      "severity": "HIGH",
+      "title": "smb: client: stop processing a read response after a receive error",
+      "programFiles": [
+        "fs/smb/client/transport.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99295.json",
+      "cnaSha256": "bb13a23cfc20076e1ecbfdb19cd354e86e81f6dde7d2d19c5c576613d0f26f23",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99302",
+      "severity": "HIGH",
+      "title": "nvmet-rdma: reject short connection requests",
+      "programFiles": [
+        "drivers/nvme/target/rdma.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99302.json",
+      "cnaSha256": "b8beab879fed73d45b5cf36ff3e06e592c7169b86131de8adc4e79f0d72de852",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99304",
+      "severity": "HIGH",
+      "title": "ceph: fix integer overflow in the snap trace bounds check",
+      "programFiles": [
+        "fs/ceph/snap.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99304.json",
+      "cnaSha256": "3e4098e301378454f4138d41b663817ce4a98725f1eee493c22e91bcc69d5c29",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99306",
+      "severity": "CRITICAL",
+      "title": "ceph: reject mdsmaps that claim more than CEPH_MAX_MDS ranks",
+      "programFiles": [
+        "fs/ceph/mdsmap.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99306.json",
+      "cnaSha256": "189ee817f64cf6656fe5b07eed056e75724677e25ee5e4a3a7234e637837e31b",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99310",
+      "severity": "CRITICAL",
+      "title": "nfsd: hold cl_lock in client_has_openowners()",
+      "programFiles": [
+        "fs/nfsd/nfs4state.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99310.json",
+      "cnaSha256": "9eb0511eaad9f0d0ce1882ced0eda447421651ce90729895c09554f3bb3294ef",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99311",
+      "severity": "HIGH",
+      "title": "udf: fix return value for non-recorded-allocated extents in udf_map_block()",
+      "programFiles": [
+        "fs/udf/inode.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99311.json",
+      "cnaSha256": "c1e3b16fedc322aa58ccf8d5588a0b465f6274398e3b51576fb03760a5054fb0",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99312",
+      "severity": "HIGH",
+      "title": "KVM: x86: Unconditionally reset MMU context when emulating INIT",
+      "programFiles": [
+        "arch/x86/kvm/x86.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99312.json",
+      "cnaSha256": "f4ea3eb46f67b79f1db9ed1e246328623579348717d79314f5e0a204509f62f6",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99317",
+      "severity": "HIGH",
+      "title": "ALSA: hwdep: Serialize DSP load requests",
+      "programFiles": [
+        "include/sound/hwdep.h",
+        "sound/core/hwdep.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99317.json",
+      "cnaSha256": "36cdfb07970eddbc95714490f639863caaafe6492f0187d6743b595e9b0f538a",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99320",
+      "severity": "HIGH",
+      "title": "ipv6: raw: fix use-after-free in rawv6_send_hdrinc()",
+      "programFiles": [
+        "net/ipv6/raw.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99320.json",
+      "cnaSha256": "4c5446479e680900a88b8535d1e3e97c9849f3df152c6b34da9a2052d9ffb8d8",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99337",
+      "severity": "HIGH",
+      "title": "KVM: TDX: Enable Bus Lock VM exit",
+      "programFiles": [
+        "arch/x86/kvm/vmx/tdx.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99337.json",
+      "cnaSha256": "65de2c8a034b0108fff0d09bcaf38eb89ef17ca54bbe025105df276ade2d6749",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99343",
+      "severity": "CRITICAL",
+      "title": "KVM: x86/mmu: Bug the VM if KVM attempts to walk more levels than the MMU has",
+      "programFiles": [
+        "arch/x86/kvm/mmu/paging_tmpl.h"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99343.json",
+      "cnaSha256": "d8864f698f8189062aad80687fa104a70102adfe00983dc01da897d7aee99c9e",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99344",
+      "severity": "CRITICAL",
+      "title": "KVM: nSVM: Ignore EFER.LMA if EFER.LME=0 when preparing L2 state",
+      "programFiles": [
+        "arch/x86/kvm/svm/nested.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99344.json",
+      "cnaSha256": "13422a6d70aa7e610e6beccb4c31ff4275e83ba073a06296274a58babe6312a5",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99345",
+      "severity": "HIGH",
+      "title": "KVM: nSVM: Reject KVM_SET_NESTED_STATE if L1 has EFER.LMA=1 && EFER.LME=0",
+      "programFiles": [
+        "arch/x86/kvm/svm/nested.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99345.json",
+      "cnaSha256": "239ac111a9ca550a4c52e0aa645adab356f11679387b8ec8fb8ad383a09fcea5",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99350",
+      "severity": "HIGH",
+      "title": "rxrpc: Fix update of call->tx_pending without holding lock",
+      "programFiles": [
+        "net/rxrpc/sendmsg.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99350.json",
+      "cnaSha256": "075c08742c36e56c5fdb4751c95bff52bc4b2024ccacd22a6e7cf4384aedd137",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99352",
+      "severity": "HIGH",
+      "title": "SUNRPC: trace an accepted transport before publishing it",
+      "programFiles": [
+        "net/sunrpc/svc_xprt.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99352.json",
+      "cnaSha256": "fff3b5b0310819b7ce0b6c2a25d54e2ef0e6d44b53a8f533f963d228825acdf8",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99355",
+      "severity": "CRITICAL",
+      "title": "SUNRPC: fix oversized GSS proxy token copy",
+      "programFiles": [
+        "net/sunrpc/auth_gss/svcauth_gss.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99355.json",
+      "cnaSha256": "a974781a9de3e82725d38c74491f2adb1aa3655ceaae7a6ddfaef1843e2010b5",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99356",
+      "severity": "HIGH",
+      "title": "SUNRPC: Do not credit control-record octets to the RPC stream",
+      "programFiles": [
+        "net/sunrpc/svcsock.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99356.json",
+      "cnaSha256": "d0545f510065f19e6d39275bb209a9eaed9a29d0276218e5e68a4d25d0fa5f98",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99357",
+      "severity": "HIGH",
+      "title": "SUNRPC: Copy the deferred RPC Call from the head buffer",
+      "programFiles": [
+        "net/sunrpc/svc_xprt.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99357.json",
+      "cnaSha256": "ff12337735d2897bfafc989a2da6839c8215271654639839bb4a306955064854",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99361",
+      "severity": "HIGH",
+      "title": "nfsd: propagate SETXATTR value decode errors",
+      "programFiles": [
+        "fs/nfsd/nfs4xdr.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99361.json",
+      "cnaSha256": "579a41f13b49133b0ad0f0768c846413c7fcbc51c1bb6be8839ca5fff709d62b",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99362",
+      "severity": "CRITICAL",
+      "title": "nfsd: preflight SEQUENCE replies before accepting a slot",
+      "programFiles": [
+        "fs/nfsd/nfs4state.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99362.json",
+      "cnaSha256": "2c2675148b6186fc887737b8e13b82d1edc32c6bd576771ca991aa9bd51e3217",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99366",
+      "severity": "CRITICAL",
+      "title": "nfsd: don't modify a session slot when replaying its cached reply",
+      "programFiles": [
+        "fs/nfsd/nfs4state.c",
+        "fs/nfsd/xdr4.h"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99366.json",
+      "cnaSha256": "b4a58cb2f3aaf4a39b17cdc04ad8dbf71fc60ab3b1d46105dc75114056d04b4b",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99369",
+      "severity": "HIGH",
+      "title": "NFSD: Destroy a recalled delegation the client does not hold",
+      "programFiles": [
+        "fs/nfsd/nfs4state.c",
+        "fs/nfsd/state.h"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99369.json",
+      "cnaSha256": "86af379f971d835832671a8830664b67d4546820e1e19a21e62b1f45c1dd4f09",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99377",
+      "severity": "HIGH",
+      "title": "NFSv4/pnfs: bound the CB_NOTIFY_DEVICEID array count before allocating",
+      "programFiles": [
+        "fs/nfs/callback_xdr.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99377.json",
+      "cnaSha256": "d6c33c1647ec078aea525e049d6baa0d927c90ffa55ade9442fec1792dd9fb12",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99380",
+      "severity": "HIGH",
+      "title": "smb: client: validate NT transaction response layout and offsets",
+      "programFiles": [
+        "fs/smb/client/cifssmb.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99380.json",
+      "cnaSha256": "bcffdab6c41616fc862295bd6e3892c682ae28e2f420f72c99dad8388bc3a508",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99383",
+      "severity": "HIGH",
+      "title": "smb: client: reclaim credits for decrypted reads with no matching mid",
+      "programFiles": [
+        "fs/smb/client/cifsproto.h",
+        "fs/smb/client/connect.c",
+        "fs/smb/client/smb2ops.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99383.json",
+      "cnaSha256": "f9cd647d767b86e26d8b473624b9c6edffe77d2d413725a76ec18391f8124da0",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99384",
+      "severity": "HIGH",
+      "title": "smb: client: fix OOB read of the resume name sent in TRANS2_FIND_NEXT2",
+      "programFiles": [
+        "fs/smb/client/readdir.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99384.json",
+      "cnaSha256": "f3a780d5a61b805fb86181308475d4306e250d258c99e15d6f572b943abc5fc9",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99386",
+      "severity": "HIGH",
+      "title": "smb: client: don't resurrect an exiting tcon from cached dir workers",
+      "programFiles": [
+        "fs/smb/client/cached_dir.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99386.json",
+      "cnaSha256": "46f84c16cdad85580708dd69c25fb9ac9690d46cd6daf2f9a5f64475f07f27e5",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99388",
+      "severity": "HIGH",
+      "title": "smb: smbdirect: fix buffer length underflow in RDMA transfers",
+      "programFiles": [
+        "fs/smb/smbdirect/rw.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99388.json",
+      "cnaSha256": "7fa5e39e9a45dd1b604b531153d4dc5bf75a1957fa054e739fb1d83269df4d1b",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99389",
+      "severity": "HIGH",
+      "title": "smb: server: size directory name conversion buffer correctly",
+      "programFiles": [
+        "fs/smb/server/misc.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99389.json",
+      "cnaSha256": "f27fdf6e599f0e23934e36ac1031b2278c057c5e3dc32770c4044351fed01c89",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99395",
+      "severity": "HIGH",
+      "title": "xfs: bound inode fork length against the fork size during log recovery",
+      "programFiles": [
+        "fs/xfs/xfs_inode_item_recover.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99395.json",
+      "cnaSha256": "4aa0ad08cca0a6f9ce04fb29554337f0e23ebf38def6358d07836cd3a7bc9b44",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99396",
+      "severity": "HIGH",
+      "title": "xfs: bound da-node entry count against the correct geometry",
+      "programFiles": [
+        "fs/xfs/libxfs/xfs_da_btree.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99396.json",
+      "cnaSha256": "efc05b5b0ba4caf46ffe3b05f96ff2d0c77ad367f2fabdec58a037cdf8d9bf83",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99400",
+      "severity": "HIGH",
+      "title": "xfs: reject out-of-range attribute value lengths in xfs_attr_copy_value",
+      "programFiles": [
+        "fs/xfs/libxfs/xfs_attr_leaf.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99400.json",
+      "cnaSha256": "1b9133b9c2752172eef91137b35b097bba12b4628c78a87a549d94baa686548d",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99422",
+      "severity": "HIGH",
+      "title": "ovl: use the pinned upper dir in ovl_fix_origin()",
+      "programFiles": [
+        "fs/overlayfs/namei.c",
+        "fs/overlayfs/overlayfs.h"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99422.json",
+      "cnaSha256": "3dde8307975e0f4d2f67611a9469dd23483a2ba2a2a70e037fcbdc2e8828b62d",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99423",
+      "severity": "HIGH",
+      "title": "ovl: take a snapshot of the name for copy up",
+      "programFiles": [
+        "fs/overlayfs/copy_up.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99423.json",
+      "cnaSha256": "10f4e591656e858eeaacc9e963715147b7c4f375a0364284b507d08c852b3407",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99424",
+      "severity": "HIGH",
+      "title": "ovl: set OVL_WHITEOUTS before publishing the upper dir",
+      "programFiles": [
+        "fs/overlayfs/copy_up.c",
+        "fs/overlayfs/readdir.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99424.json",
+      "cnaSha256": "437cef5a59e536368dfcc68ef8c2d5750857a45b948226c6c250d55ca6ca6c7d",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99425",
+      "severity": "HIGH",
+      "title": "ovl: hold a reference on the parent in readdir",
+      "programFiles": [
+        "fs/overlayfs/readdir.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99425.json",
+      "cnaSha256": "56a4f27373f5c0d9cc206942bee2821709217e739da1fa0a332d859d6d087665",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99429",
+      "severity": "HIGH",
+      "title": "ocfs2: pin refcount trees before dropping the lookup lock",
+      "programFiles": [
+        "fs/ocfs2/refcounttree.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99429.json",
+      "cnaSha256": "d099618d791044cf5c5b7b59ef626d0b022bb791e5138cd6f9f10fae36d77baf",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99432",
+      "severity": "HIGH",
+      "title": "ocfs2/dlm: hold the lookup reference across convert AST enqueue",
+      "programFiles": [
+        "fs/ocfs2/dlm/dlmconvert.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99432.json",
+      "cnaSha256": "d5b2d699f9846b4f8d0aa9ddd9096efa957b070f16116aad0ebcf350c54129ab",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99441",
+      "severity": "CRITICAL",
+      "title": "nvmet-auth: serialize access to DH-HMAC-CHAP state to fix UAF",
+      "programFiles": [
+        "drivers/nvme/target/auth.c",
+        "drivers/nvme/target/fabrics-cmd-auth.c",
+        "drivers/nvme/target/nvmet.h"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99441.json",
+      "cnaSha256": "f68dd77faf2d81cf3b6877f412877b75411ef065366f8258cd37dc7f8fc8c579",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99448",
+      "severity": "HIGH",
+      "title": "ufs: use u64 for directory size in ufs_last_byte",
+      "programFiles": [
+        "fs/ufs/dir.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99448.json",
+      "cnaSha256": "2c05dae86dd45a029c7ec55cb5ab994fd2ee18c6487377f311699ab609e051a6",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99451",
+      "severity": "HIGH",
+      "title": "wifi: mt76: mt7996: unlink TWT flow if the MCU rejects the agreement",
+      "programFiles": [
+        "drivers/net/wireless/mediatek/mt76/mt7996/mac.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99451.json",
+      "cnaSha256": "e9d83d7ae95d74c0f030dd7e9e75b53e047edaf731545758f3f917d8b888cb8a",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99454",
+      "severity": "HIGH",
+      "title": "staging: rtl8723bs: fix protected RX frame validation in decrypt path",
+      "programFiles": [
+        "drivers/staging/rtl8723bs/core/rtw_recv.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99454.json",
+      "cnaSha256": "6a2005d2db3771209838c52e36b987ce561cd780d4dc927c6ea22ba5beb38ebd",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99460",
+      "severity": "CRITICAL",
+      "title": "mptcp: hold MP_JOIN msk ref when cloning reqsk",
+      "programFiles": [
+        "include/net/mptcp.h",
+        "net/ipv4/inet_connection_sock.c",
+        "net/mptcp/subflow.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99460.json",
+      "cnaSha256": "bde69fd407770d294c965858886b8596a06f42c56f03f6c8bab283b20c6966d0",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99462",
+      "severity": "HIGH",
+      "title": "mm/truncate: look up the end-edge straddler by index",
+      "programFiles": [
+        "mm/truncate.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99462.json",
+      "cnaSha256": "ed7e431784d6b76986ff28bfb6faa9c9d93c37b28ba14e715bd446bd4a2a335d",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99463",
+      "severity": "HIGH",
+      "title": "mm/rmap: don't discard lazyfree THPs at PMD level",
+      "programFiles": [
+        "mm/rmap.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99463.json",
+      "cnaSha256": "69c286341a0292be350c34c9dc73b259b3bad9ef3c288cbface31871155dd72b",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99468",
+      "severity": "HIGH",
+      "title": "media: imx-jpeg: cancel timeout worker when streaming stops",
+      "programFiles": [
+        "drivers/media/platform/nxp/imx-jpeg/mxc-jpeg.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99468.json",
+      "cnaSha256": "8d16b003ce72efb97c429242e2c4a5921f4cb056871a3b02401547fdfa94b837",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99471",
+      "severity": "HIGH",
+      "title": "KVM: PPC: Book3S HV: Add SRCU protection for virtual-mode HPT hcalls",
+      "programFiles": [
+        "arch/powerpc/kvm/book3s_hv.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99471.json",
+      "cnaSha256": "7d0703bf2b8bc482ad89fa1a6ca621c1f0b22282d0c96fdf7b6ce49cdd7e5ace",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99472",
+      "severity": "HIGH",
+      "title": "KVM: pfncache: use a dedicated invalidation sequence for cache refresh",
+      "programFiles": [
+        "include/linux/kvm_host.h",
+        "virt/kvm/kvm_main.c",
+        "virt/kvm/pfncache.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99472.json",
+      "cnaSha256": "571e19aacb7ec9d240d230c4d42aefeffc938758d1419a3f38989ff4c8dc6729",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99473",
+      "severity": "HIGH",
+      "title": "KVM: guest_memfd: Gracefully handle xarray errors when binding a memslot",
+      "programFiles": [
+        "virt/kvm/guest_memfd.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99473.json",
+      "cnaSha256": "ef28c381c4e339c24dfca3b397a12cfd56d9d2fa754cde2f882a2d7461435cae",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99477",
+      "severity": "HIGH",
+      "title": "fs/proc/task_mmu: pin mm_users in do_pagemap_scan()",
+      "programFiles": [
+        "fs/proc/task_mmu.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99477.json",
+      "cnaSha256": "0dc4116ce6a91122518a6c048562ff8f36ef7cf536aa4222c18f0c9715b779fa",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99478",
+      "severity": "HIGH",
+      "title": "filelock: keep superblock active through delegation wait",
+      "programFiles": [
+        "include/linux/filelock.h"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99478.json",
+      "cnaSha256": "22c93a0df5a07f138bfac5731b4a05352aa248e80f17d191f4b40049d710f30f",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99480",
+      "severity": "HIGH",
+      "title": "drm/panthor: Fix TOCTOU race between GROUP_REGISTERED check and erase",
+      "programFiles": [
+        "drivers/gpu/drm/panthor/panthor_sched.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99480.json",
+      "cnaSha256": "547ecef1ffb7896f58f7ac83c6836e0832d793f80591469d5ef89714fdd14f27",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99484",
+      "severity": "HIGH",
+      "title": "ALSA: emux: Fix UAF of soundfont zones at note-on",
+      "programFiles": [
+        "sound/synth/emux/emux_synth.c",
+        "sound/synth/emux/soundfont.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99484.json",
+      "cnaSha256": "5990bf9b98defeb3751b48715b6e81616b0191007aed373ec0278c9519d6b8ee",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99485",
+      "severity": "HIGH",
+      "title": "accel/amdxdna: clear the mailbox channel pointer when starting it fails",
+      "programFiles": [
+        "drivers/accel/amdxdna/aie2_message.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99485.json",
+      "cnaSha256": "feabc9b9a4a8b0fe8ec6db49f57e10dc8d54aebdedf0b42f08db4b78b6098d86",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99489",
+      "severity": "HIGH",
+      "title": "HID: wacom: Redesign shared sibling data lifecycle",
+      "programFiles": [
+        "drivers/hid/wacom_sys.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99489.json",
+      "cnaSha256": "3b59e19e620ea8423676533d223a395f546171f5a8a26430b1ffe8b9a706b63c",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99506",
+      "severity": "HIGH",
+      "title": "mm/hugetlb: fix use-after-free of a new anon folio",
+      "programFiles": [
+        "mm/hugetlb.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99506.json",
+      "cnaSha256": "ca7b73ab2ae6e66d8def1f0c0a4a54d39ed4013d034312989ca31c6305307a06",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99507",
+      "severity": "HIGH",
+      "title": "mm/hugetlb: fix use-after-free in hugetlb_mfill_atomic_pte()",
+      "programFiles": [
+        "mm/hugetlb.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99507.json",
+      "cnaSha256": "767635e5436a966bb4325f45dcd3af9c89bdc61b5b4f5103a5e81af03e9777f4",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99510",
+      "severity": "HIGH",
+      "title": "media: hackrf: fix use-after-free in hackrf_alloc_urbs() error path",
+      "programFiles": [
+        "drivers/media/usb/hackrf/hackrf.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99510.json",
+      "cnaSha256": "632fdd92f54856e5f580960af7d74939612dbd0100c7efc769ed31d6ee78732f",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99515",
+      "severity": "HIGH",
+      "title": "iommufd: Fix event queue release use-after-free",
+      "programFiles": [
+        "drivers/iommu/iommufd/eventq.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99515.json",
+      "cnaSha256": "3741533862dc291ca483d656831fb5ab1306d93f40db15703f02a09390692722",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99522",
+      "severity": "HIGH",
+      "title": "RDMA/irdma: avoid use-after-free in icrdma_remove",
+      "programFiles": [
+        "drivers/infiniband/hw/irdma/icrdma_if.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99522.json",
+      "cnaSha256": "2287dd7090e005fb1fbb14dc6f41cd34c2ddac64212d145c8deaa05c8cd74995",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99523",
+      "severity": "HIGH",
+      "title": "RDMA/uverbs: Fix DMABUF use-after-free during ufile cleanup",
+      "programFiles": [
+        "drivers/infiniband/core/ib_core_uverbs.c",
+        "drivers/infiniband/core/uverbs.h",
+        "drivers/infiniband/core/uverbs_std_types_dmabuf.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99523.json",
+      "cnaSha256": "8ebedb5c9a96b5b44be7e2fefdc13606e03914e779718c21a0c5f6405826c9ad",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99526",
+      "severity": "HIGH",
+      "title": "smb: client: fix use-after-free infoleak via the readdir resume name",
+      "programFiles": [
+        "fs/smb/client/cifssmb.c",
+        "fs/smb/client/readdir.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99526.json",
+      "cnaSha256": "0988361e6e2ca7f9fee9a213ccf6fe68799a1a6a35db0058c392aa0b6b848514",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99528",
+      "severity": "HIGH",
+      "title": "SUNRPC: fix netns use-after-free in write_gssp()",
+      "programFiles": [
+        "net/sunrpc/auth_gss/svcauth_gss.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99528.json",
+      "cnaSha256": "68c7ba20c9e588f2b4b66dc941edd5f097fef734235c79f76c7cea27e38b08d0",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99530",
+      "severity": "HIGH",
+      "title": "cgroup: serialize migrations of newly forked processes",
+      "programFiles": [
+        "kernel/cgroup/cgroup.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99530.json",
+      "cnaSha256": "9586d3c001b42bef9dbb50786397b3ec125c88d79936f8d8a359952aff6e132d",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99531",
+      "severity": "HIGH",
+      "title": "ksmbd: verify transform SessionId matches the decrypted header",
+      "programFiles": [
+        "fs/smb/server/server.c",
+        "fs/smb/server/smb2pdu.c",
+        "fs/smb/server/smb2pdu.h"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99531.json",
+      "cnaSha256": "8add4ea816c13315a2bc05f201be08130036c8033e8ff0ed3824904640c54b4b",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99532",
+      "severity": "HIGH",
+      "title": "ksmbd: validate security descriptor offsets before pointer arithmetic",
+      "programFiles": [
+        "fs/smb/server/smbacl.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99532.json",
+      "cnaSha256": "a1ec12d3ef0bde1b498bc239a5d967353ff2881366bc6ebce013d5d05b93ab66",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99535",
+      "severity": "HIGH",
+      "title": "ksmbd: prevent share root removal through empty paths",
+      "programFiles": [
+        "fs/smb/server/vfs.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99535.json",
+      "cnaSha256": "20ec2568505fda9cff6519a86f0b01675fdd17a9583f17665ebb0f45696ae716",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99536",
+      "severity": "HIGH",
+      "title": "ksmbd: prevent session binding in compound requests",
+      "programFiles": [
+        "fs/smb/server/smb2misc.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99536.json",
+      "cnaSha256": "e3d925fcf73bde0a13efad38dc032e799ccf828effdc3f1ccf1978abf0ab5b84",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99539",
+      "severity": "HIGH",
+      "title": "ksmbd: fix session reference leak on compounded SESSION_SETUP",
+      "programFiles": [
+        "fs/smb/server/smb2pdu.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99539.json",
+      "cnaSha256": "6064fd5672ebf21b0198930960318df894f2a68a8323ded9b156b0b9d2a48de8",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99540",
+      "severity": "CRITICAL",
+      "title": "ksmbd: fix parent dentry lifetime in directory enumeration",
+      "programFiles": [
+        "fs/smb/server/smb_common.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99540.json",
+      "cnaSha256": "50899e27cc955791d29179e3c9560a7472e1daa7b59ca617977f202aecfd00b7",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99541",
+      "severity": "HIGH",
+      "title": "ksmbd: fix OOB read and cross-share confusion in ksmbd_validate_name_reconnect()",
+      "programFiles": [
+        "fs/smb/server/vfs_cache.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99541.json",
+      "cnaSha256": "83bf5f8f537c9cb337bd28640323793e61d668ec79270bff2497fdd61edca8b9",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99542",
+      "severity": "HIGH",
+      "title": "ksmbd: deny access for an empty DACL instead of granting the request",
+      "programFiles": [
+        "fs/smb/server/smbacl.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99542.json",
+      "cnaSha256": "223d6ace035f6000efe94094672ae3252c876a951ab950de9c49855170298445",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99544",
+      "severity": "HIGH",
+      "title": "Drivers: hv: vmbus: Bounds check the shared ring buffer indices",
+      "programFiles": [
+        "drivers/hv/ring_buffer.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99544.json",
+      "cnaSha256": "9b00cb106c8d9b28d1d48aef36d6160ac07850a238a257b95874028ffbe7c700",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99546",
+      "severity": "HIGH",
+      "title": "net/sched: cls_flower: avoid stale mask references after delete",
+      "programFiles": [
+        "net/sched/cls_flower.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99546.json",
+      "cnaSha256": "e81e9aad698b101ef6b680fb637a1c99bbe7a3a4720f8704fd904e6be894bcf5",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99549",
+      "severity": "HIGH",
+      "title": "smb: client: do not pass a NULL buf to is_oplock_break()",
+      "programFiles": [
+        "fs/smb/client/connect.c",
+        "fs/smb/client/smb2ops.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99549.json",
+      "cnaSha256": "df0d331898d68062389184645aedf0d6c302ce7a431a7d2ef6e7c6e881fee28b",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99554",
+      "severity": "HIGH",
+      "title": "net: usb: pegasus: do not advance rx_skb->data on dropped frames",
+      "programFiles": [
+        "drivers/net/usb/pegasus.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99554.json",
+      "cnaSha256": "fd1b48cc88faa8a05750e78b750c07da94d58d2eb32b9076f1654f349d2898f8",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99556",
+      "severity": "HIGH",
+      "title": "ksmbd: serialize directory emptiness checks with readdir",
+      "programFiles": [
+        "fs/smb/server/smb2pdu.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99556.json",
+      "cnaSha256": "eb517edf2a3d8e0d0455d85a09889bfd4e4029597a8f70df53f73791320edb5d",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99573",
+      "severity": "HIGH",
+      "title": "KVM: arm64: vgic: Stop the target vcpu when disabling LPIs",
+      "programFiles": [
+        "arch/arm64/kvm/vgic/vgic-mmio-v3.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99573.json",
+      "cnaSha256": "a67405c0957aef7bb516ec52d54799e3a9cc7033b20beeb175f80c4e4c331de9",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99574",
+      "severity": "HIGH",
+      "title": "f2fs: bound the SIT/NAT bitmaps by the checkpoint pack",
+      "programFiles": [
+        "fs/f2fs/super.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99574.json",
+      "cnaSha256": "509b5ad94001cefb16a78a1e3649d34b361dddc500cb526ac2eec5d0a7a9815f",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99575",
+      "severity": "HIGH",
+      "title": "f2fs: return -EIO for a lost inode block after cp_error",
+      "programFiles": [
+        "fs/f2fs/node.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99575.json",
+      "cnaSha256": "7d92e1abea540ed0a6db0aa016cdf7e1611c292c94d6286ab108dd5ee3393ba4",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99577",
+      "severity": "HIGH",
+      "title": "wifi: rtw88: usb: bound what the driver feeds the after-DTIM queue",
+      "programFiles": [
+        "drivers/net/wireless/realtek/rtw88/usb.c",
+        "drivers/net/wireless/realtek/rtw88/usb.h"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99577.json",
+      "cnaSha256": "ed3b90635de8ab87cb0602fc0d2cb4bd0a44798503db8d8e076440c10ac04384",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99578",
+      "severity": "HIGH",
+      "title": "wifi: rtw88: usb: route bmc frames via the high queue only for DTIM delivery",
+      "programFiles": [
+        "drivers/net/wireless/realtek/rtw88/usb.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99578.json",
+      "cnaSha256": "eddc8a5023c07d86d1d6e66140d7ff9fb9cd63c6c40eace8ca995d4d86b52eeb",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99580",
+      "severity": "HIGH",
+      "title": "mm/userfaultfd: only allocate anon_vma in CoW mappings",
+      "programFiles": [
+        "mm/hugetlb.c",
+        "mm/userfaultfd.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99580.json",
+      "cnaSha256": "cf470f0aa82bcb97edaa45b8a1048a1b7bc375a933ba755c0ab611053cb3504d",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99582",
+      "severity": "HIGH",
+      "title": "sctp: re-point retained control chunks on association migration",
+      "programFiles": [
+        "include/net/sctp/sm.h",
+        "net/sctp/sm_make_chunk.c",
+        "net/sctp/socket.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99582.json",
+      "cnaSha256": "7cef73144365ec65ee5ab1e2238985481fd17d04fbdf9625472bcd4c8559d903",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99583",
+      "severity": "HIGH",
+      "title": "sctp: hold shkey across socket migration",
+      "programFiles": [
+        "net/sctp/socket.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99583.json",
+      "cnaSha256": "1e908aa66942a4ff3fbfa619f75aeb5273d5c6cafc4e32fe290c4068471341d2",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99586",
+      "severity": "HIGH",
+      "title": "iommu/arm-smmu-v3: Handle ARM erratum for CONT under invalidation with SVA",
+      "programFiles": [
+        "Documentation/arch/arm64/silicon-errata.rst",
+        "drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3-sva.c",
+        "drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c",
+        "drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.h"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99586.json",
+      "cnaSha256": "d6300f095bf08b2cbb5a936bd72bd1fe51ac45980c7e1971a87987632e125a96",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99590",
+      "severity": "CRITICAL",
+      "title": "ceph: clamp the inline data length in ceph_fill_inline_data()",
+      "programFiles": [
+        "fs/ceph/addr.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99590.json",
+      "cnaSha256": "1dda5b3083c46cdff1eae9ec17dbd9c3f0407d396ea43e415cb62dad7c2729b3",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99591",
+      "severity": "HIGH",
+      "title": "iommu/amd: Force device table to maximum size",
+      "programFiles": [
+        "drivers/iommu/amd/init.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99591.json",
+      "cnaSha256": "ef1bcabe2007aafdc29f80823ee9722c9a404e970eeb7543c2eb3cf3abaaa8f8",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99592",
+      "severity": "HIGH",
+      "title": "x86/mm: Fix global ASID handed out to two processes",
+      "programFiles": [
+        "arch/x86/mm/tlb.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99592.json",
+      "cnaSha256": "7858ed97ae3160bc995306b65a6ca4b440a2fd4073f569861bfc022ee12df5c1",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99599",
+      "severity": "HIGH",
+      "title": "udf: don't use eloc after the end of the unallocated space table",
+      "programFiles": [
+        "fs/udf/balloc.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99599.json",
+      "cnaSha256": "e194874e828ee7213412bbf28c64541d85b1d32f2ae37170fd35bd99ac26ecb0",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99601",
+      "severity": "HIGH",
+      "title": "udf: check the unallocated space table when it is loaded",
+      "programFiles": [
+        "fs/udf/super.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99601.json",
+      "cnaSha256": "ae2158d541325a17b737cd51ffd08928d1311733f8c2c37842ce4990ab523d79",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99602",
+      "severity": "HIGH",
+      "title": "udf: don't let the extent type hide an exhausted free-space table extent",
+      "programFiles": [
+        "fs/udf/balloc.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99602.json",
+      "cnaSha256": "3aec5c837b0ed6e952663540e90c591a13bbde813d7bdd7a9ee20c3e504b228a",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99657",
+      "severity": "HIGH",
+      "title": "mm/mmu_notifier: set ->mm only after mmgrab()",
+      "programFiles": [
+        "mm/mmu_notifier.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99657.json",
+      "cnaSha256": "e418f80dc74f789195612c962899a4f9cf74df280e262a379057a9d8a76482fd",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99659",
+      "severity": "HIGH",
+      "title": "mm/mmu_gather: fix flushing ranges with 4 GiB or larger",
+      "programFiles": [
+        "include/asm-generic/tlb.h"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99659.json",
+      "cnaSha256": "2058ef884564031d2539c0be33aeac8435b55b9b56e784b604f405fa0e028a98",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99661",
+      "severity": "HIGH",
+      "title": "mm/gup: check for overflow when converting nr_pages to bytes in GUP-fast",
+      "programFiles": [
+        "mm/gup.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99661.json",
+      "cnaSha256": "0c94de79d2b3994b33e507bebca454b09d48b53fe4e56fbe9700266900ee9ab5",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99667",
+      "severity": "HIGH",
+      "title": "mm/khugepaged: always recheck the pmd in try_collapse_pte_mapped_thp()",
+      "programFiles": [
+        "mm/khugepaged.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99667.json",
+      "cnaSha256": "b5082ae8557921ea75677da8a204d1d8e216533864fe8cb0528a20795a01082d",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99668",
+      "severity": "HIGH",
+      "title": "mm/huge_memory: fix zapping migration entries for device-private THPs",
+      "programFiles": [
+        "mm/huge_memory.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99668.json",
+      "cnaSha256": "7098ed790b133acc373aa04f81b867d93e8cba3e4a41ad23261d328ac0eac6f9",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99672",
+      "severity": "HIGH",
+      "title": "can: protect the receive lists with a per-device lock",
+      "programFiles": [
+        "include/linux/can/can-ml.h",
+        "include/net/netns/can.h",
+        "net/can/af_can.c",
+        "net/can/bcm.c",
+        "net/can/isotp.c",
+        "net/can/raw.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99672.json",
+      "cnaSha256": "0fd9ae6f131509c6e8599c89e54026d7f88bfd9d17361c8973c137bcbb1ad6ee",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99675",
+      "severity": "HIGH",
+      "title": "nvmet: reject keep-alive timeouts that would overflow",
+      "programFiles": [
+        "drivers/nvme/target/admin-cmd.c",
+        "drivers/nvme/target/core.c",
+        "drivers/nvme/target/nvmet.h"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99675.json",
+      "cnaSha256": "44fcc0726ac842a40d3d0fa2d3d4f6bc603dabeaa5b2f59c21927e8020023fb0",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99676",
+      "severity": "CRITICAL",
+      "title": "net: restore refcount ordering for lockless socket access",
+      "programFiles": [
+        "net/core/filter.c",
+        "net/ipv4/inet_connection_sock.c",
+        "net/ipv4/inet_hashtables.c",
+        "net/ipv4/inet_timewait_sock.c",
+        "net/ipv4/syncookies.c",
+        "net/ipv4/tcp_fastopen.c",
+        "net/ipv6/inet6_hashtables.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99676.json",
+      "cnaSha256": "e4f53ed36e5757e5243c90206a5494678776d6ffca1340f643f634f05296a82c",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99677",
+      "severity": "HIGH",
+      "title": "xfs: clamp the pNFS layout range to the maximum file size",
+      "programFiles": [
+        "fs/xfs/xfs_pnfs.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99677.json",
+      "cnaSha256": "b45fd45307b01ad5dfbeaf05925d1e3eacb6e1cc5ffa0cf4d8137cc8d43abb4b",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99678",
+      "severity": "HIGH",
+      "title": "xfs: cap the block count of xfs_iomap_write_direct() at one extent",
+      "programFiles": [
+        "fs/xfs/xfs_iomap.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99678.json",
+      "cnaSha256": "bd31d76664c65d62f57747afe91b0038b1cc7fcf6a89a456a9b91451d605ac52",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99679",
+      "severity": "HIGH",
+      "title": "xfs: refuse a pNFS LAYOUTCOMMIT of a range without blocks",
+      "programFiles": [
+        "fs/xfs/xfs_file.c",
+        "fs/xfs/xfs_ioend.c",
+        "fs/xfs/xfs_iomap.c",
+        "fs/xfs/xfs_iomap.h",
+        "fs/xfs/xfs_pnfs.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99679.json",
+      "cnaSha256": "249499ad0e1416c830ebc5db3de67ad26b1278c285131d180b3091f9aa043efc",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99688",
+      "severity": "HIGH",
+      "title": "net/sched: sch_qfq: prevent aggregate self-replacement",
+      "programFiles": [
+        "net/sched/sch_qfq.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99688.json",
+      "cnaSha256": "011cd6770c36612a9ae58c051ee9a66a52e26f646e7ab3ac585271e0a66a4c74",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99690",
+      "severity": "HIGH",
+      "title": "ocfs2: cache the mount context for dentry lock callbacks",
+      "programFiles": [
+        "fs/ocfs2/dcache.h",
+        "fs/ocfs2/dlmglue.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99690.json",
+      "cnaSha256": "9436a8593e6288e27101681a2ca34d5098e157e53dd288b316528cc3029ab311",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99697",
+      "severity": "HIGH",
+      "title": "mm: memcontrol: fix NULL pointer deref and UAF from high_work_func() on dying memcg",
+      "programFiles": [
+        "mm/memcontrol.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99697.json",
+      "cnaSha256": "7c7987153b313a88bb7ec31688b6a4e69a98d70cee35435304015cbc939de83d",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99706",
+      "severity": "HIGH",
+      "title": "mm: fix address wraparound when scanning large folio PTEs",
+      "programFiles": [
+        "mm/memory.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99706.json",
+      "cnaSha256": "8bae278657c907da7a8f2b020a3adaf3ed4f58e66c6d3e5bba711b0039dc23de",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99707",
+      "severity": "HIGH",
+      "title": "mm/khugepaged: flush deferred unmaps before dropping a failed folio",
+      "programFiles": [
+        "mm/khugepaged.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99707.json",
+      "cnaSha256": "d03d0e5ca42e431fd2f3f5d8f4102af20681c71050e7e4ea932c02ed22e1ad8f",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99709",
+      "severity": "HIGH",
+      "title": "inet: frags: limit the truesize of a reassembly queue",
+      "programFiles": [
+        "include/net/inet_frag.h",
+        "net/ipv4/inet_fragment.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99709.json",
+      "cnaSha256": "5485fa2b927f40911a21af64d5aabc6dd69cbc5dd472383d009d2ada82ff5f60",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99710",
+      "severity": "HIGH",
+      "title": "KVM: x86/mmu: Cap number of parent PTEs per SP at 1000 (the arbitrary rmap limit)",
+      "programFiles": [
+        "arch/x86/kvm/mmu/mmu.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99710.json",
+      "cnaSha256": "c77f3d0574eca39fa573324742d78d46b9ad4a26384eb258cf8fad8fc0561c9e",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99722",
+      "severity": "HIGH",
+      "title": "vringh: bound top-level re-entry into indirect tables",
+      "programFiles": [
+        "drivers/vhost/vringh.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99722.json",
+      "cnaSha256": "cfc1ed511f028b0a6b397c07ed1daba3df5a6aa8629230a01fecfb25f38caf49",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99725",
+      "severity": "HIGH",
+      "title": "cipso: fix optlen corruption in cipso_v4_delopt()",
+      "programFiles": [
+        "net/ipv4/cipso_ipv4.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99725.json",
+      "cnaSha256": "82004cf70646d66e81f898a4ba413b3551128a56606c2e8faeb9f87912eeb6fc",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99730",
+      "severity": "HIGH",
+      "title": "mm/filemap: finish fault cleanup before dropping the fault lock",
+      "programFiles": [
+        "mm/filemap.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99730.json",
+      "cnaSha256": "f9034e11e3596f6e30cd9ef4418d76d8fb65c074907d8f103cefc3ac7d16e04e",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99735",
+      "severity": "HIGH",
+      "title": "mm/mglru: don't use stack pointers when walking PUD and PMD tables",
+      "programFiles": [
+        "mm/vmscan.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99735.json",
+      "cnaSha256": "a5ea50d823b7329acf80beef7c6db6456e161043bc92a731cffaf47c6e91d2be",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99744",
+      "severity": "HIGH",
+      "title": "net: atl1c: drop oversized RX frames instead of panicking",
+      "programFiles": [
+        "drivers/net/ethernet/atheros/atl1c/atl1c_main.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99744.json",
+      "cnaSha256": "75d9c2985b3784d2479ee7663024a3cecb8a896f2a0669c75272b52abb9a84da",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99753",
+      "severity": "HIGH",
+      "title": "drm/loongson: Fix double free on BO initialization failure",
+      "programFiles": [
+        "drivers/gpu/drm/loongson/lsdc_ttm.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99753.json",
+      "cnaSha256": "1ae8d637aa1d0755b6c38ee8cefa05d023dc8b2df59a03b730a8a228f57d9a46",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99754",
+      "severity": "HIGH",
+      "title": "scsi: target: Verify the iSCSI ISID is null-terminated",
+      "programFiles": [
+        "drivers/target/target_core_fabric_lib.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99754.json",
+      "cnaSha256": "9934ef3d22712559cc082de121af56f81e2b3a68f18f75a4ce20df29972fcde0",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99755",
+      "severity": "HIGH",
+      "title": "ptp: fix use-after-free in extts_fifo_show() reading tsevqs unlocked",
+      "programFiles": [
+        "drivers/ptp/ptp_sysfs.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99755.json",
+      "cnaSha256": "f786e8db5f67ec21217f109bcf225fd6f4cd51c91076300fddf10f577dc63c27",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99758",
+      "severity": "HIGH",
+      "title": "sctp: account for chunk padding in sctp_init_cause()",
+      "programFiles": [
+        "net/sctp/sm_make_chunk.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99758.json",
+      "cnaSha256": "89bea2f235dfaa25ac781cf4775b1490f888faa75b56f4ab7c640db6207f1313",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99760",
+      "severity": "HIGH",
+      "title": "batman-adv: tt: ignore ROAM flag of received ADD changes",
+      "programFiles": [
+        "net/batman-adv/translation-table.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99760.json",
+      "cnaSha256": "fc3ce670f837263dd3235297e57bb6fed8b84198902baf1e2a257b99f928709b",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99761",
+      "severity": "HIGH",
+      "title": "batman-adv: stop originator purge worker before freeing TT",
+      "programFiles": [
+        "net/batman-adv/main.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99761.json",
+      "cnaSha256": "9afd25f58d3320bce0433259952cde935841d7a65fd30d5774c9723405df73e1",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99762",
+      "severity": "HIGH",
+      "title": "batman-adv: mcast: validate tracker padding before forwarding",
+      "programFiles": [
+        "net/batman-adv/multicast_forw.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99762.json",
+      "cnaSha256": "4763f434106a49781f38cdb04f754a8d3f2d372de45e5b7a756373c1078a5002",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99767",
+      "severity": "HIGH",
+      "title": "xfrm4: use a full socket for local errors",
+      "programFiles": [
+        "net/ipv4/xfrm4_output.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99767.json",
+      "cnaSha256": "7b958863f6d73e226e35a5612c32163a4486faf587ca2f5a30de0e6082c0fdbb",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99773",
+      "severity": "HIGH",
+      "title": "drm/drm_crtc: ensure dma_fence_ops remain valid during device unbind",
+      "programFiles": [
+        "drivers/gpu/drm/drm_crtc.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99773.json",
+      "cnaSha256": "f79c66576b0017ac5fadb76262b2dbca78b06037e63f37153b7adcfd481bfca3",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99775",
+      "severity": "HIGH",
+      "title": "xfrm: interface: validate the IP header on xmit",
+      "programFiles": [
+        "net/xfrm/xfrm_interface_core.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99775.json",
+      "cnaSha256": "1140d130836968ab01811589db170a1173dada61b16c32480c4bba20b576746a",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99784",
+      "severity": "HIGH",
+      "title": "9p/xen: fix refcount leak in p9_xen_response() on wrong tag",
+      "programFiles": [
+        "net/9p/trans_xen.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99784.json",
+      "cnaSha256": "154c68dc90c482d7f8861e184539b539dd78681f4022682f9f59da7d99e041e1",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99792",
+      "severity": "HIGH",
+      "title": "smb/server: prevent file publication after tree disconnect",
+      "programFiles": [
+        "fs/smb/server/mgmt/tree_connect.c",
+        "fs/smb/server/mgmt/tree_connect.h",
+        "fs/smb/server/smb2pdu.c",
+        "fs/smb/server/vfs_cache.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99792.json",
+      "cnaSha256": "854a6d88200d1a349bd19b4b5b03533ad829b8e7e967cae1af67420a8f2b2274",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99794",
+      "severity": "HIGH",
+      "title": "Bluetooth: L2CAP: Reject signalling responses in invalid states",
+      "programFiles": [
+        "net/bluetooth/l2cap_core.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99794.json",
+      "cnaSha256": "38a3326660a2591e52802c5839312f5d14687f70e8cefd75fc3706c57751a238",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99798",
+      "severity": "HIGH",
+      "title": "io_uring: defer foreign io-wq enqueues to task_work",
+      "programFiles": [
+        "io_uring/io_uring.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99798.json",
+      "cnaSha256": "5e8e505e19dd6f12c46ae85f822ff77e51abaa4654d6f318dbd0c54c4a38314e",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99800",
+      "severity": "HIGH",
+      "title": "io_uring: free the task context after a grace period",
+      "programFiles": [
+        "include/linux/io_uring_types.h",
+        "io_uring/io_uring.c",
+        "io_uring/tctx.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99800.json",
+      "cnaSha256": "5975c79bb27fa4700066b55ec092c6809e4a29a1060b74f4501f788346ba1899",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "cve": "CVE-2026-99804",
+      "severity": "HIGH",
+      "title": "io_uring/io-wq: save worker type before dropping its reference",
+      "programFiles": [
+        "io_uring/io-wq.c"
+      ],
+      "cnaUrl": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99804.json",
+      "cnaSha256": "1d13b26eadfab4a8a2a2ae189b94d00f63a3c152815ed4b7cf7f4e6a9718ab64",
+      "reviewedAt": "2026-11-29"
+    }
+  ],
+  "analysisMethod": "Linux CNA programFiles for every listed CVE are kernel implementation or private headers, not exported UAPI; none is shipped in the exact official package. Canonical explicit binary-exclude tags are retained per entry without extrapolating them to other CVEs. CI must match all installed owned-file hashes and reject ELF/kernel payloads and any runtime package before using this classification. Host kernel applicability is outside scope."
+}
