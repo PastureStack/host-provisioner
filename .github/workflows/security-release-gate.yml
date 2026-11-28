@@ -78,7 +78,7 @@ jobs:
             echo "OpenPGP VEX no longer applies" >&2
             exit 1
           fi
-          grep -F 'pkg:golang/golang.org/x/crypto@v0.56.0' security/openvex.json
+          grep -F 'pkg:golang/golang.org/x/crypto@v0.59.0' security/openvex.json
 
       - name: Scan source, product, and build image
         shell: bash
