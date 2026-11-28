@@ -67,6 +67,19 @@ jobs:
           grep -F 'go1.27.4' evidence/product-go-version.txt >/dev/null
           grep -F $'build\tCGO_ENABLED=0' evidence/product-go-version.txt >/dev/null
 
+      - name: Retain two reproducible native archives
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp dist/artifacts/host-provisioner-0.39.13-linux-amd64.tar.xz evidence/first-build.tar.xz
+          cp bin/host-provisioner evidence/first-binary
+          rm bin/host-provisioner
+          make DAPPER_IMAGE="$DAPPER_IMAGE" build package
+          cmp evidence/first-binary bin/host-provisioner
+          cmp evidence/first-build.tar.xz dist/artifacts/host-provisioner-0.39.13-linux-amd64.tar.xz
+          rm evidence/first-binary
+          cp dist/artifacts/host-provisioner-0.39.13-linux-amd64.tar.xz evidence/
+
       - name: Prove the product OpenPGP exclusion
         run: |
           set -euo pipefail
@@ -105,6 +118,20 @@ jobs:
           docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v "$PWD:/work" -w /work -v "$cache:/root/.cache/trivy" "$TRIVY_IMAGE" image \
             --skip-db-update --offline-scan --format cyclonedx --output /work/evidence/dapper.cdx.json "$DAPPER_IMAGE"
 
+      - name: Produce source and native product SBOMs
+        shell: bash
+        run: |
+          set -euo pipefail
+          cache="$RUNNER_TEMP/trivy-cache"
+          docker run --rm -v "$PWD:/scan:ro" -v "$PWD/evidence:/evidence" -v "$cache:/root/.cache/trivy" "$TRIVY_IMAGE" fs --skip-db-update --offline-scan --format cyclonedx --output /evidence/source.cdx.json /scan
+          product_tree=$(mktemp -d)
+          trap 'rm -rf "$product_tree"' EXIT
+          cp bin/host-provisioner "$product_tree/host-provisioner"
+          docker run --rm -v "$product_tree:/scan:ro" -v "$PWD/evidence:/evidence" -v "$cache:/root/.cache/trivy" "$TRIVY_IMAGE" rootfs --skip-db-update --offline-scan --format cyclonedx --output /evidence/product.cdx.json /scan
+          jq -e '.bomFormat == "CycloneDX" and (.components | length > 3)' evidence/product.cdx.json >/dev/null
+          python3 -B .github/scripts/test_header_payload.py
+          bash .github/scripts/check-header-payload.sh "$DAPPER_IMAGE" > evidence/header-installed-payload.json
+
       - name: Enforce product safety and review build-only headers
         shell: bash
         run: |
@@ -137,10 +164,14 @@ jobs:
                 purl: (.PkgIdentifier.PURL // "")
               }
           ]' evidence/dapper-security.json > evidence/dapper-critical-high-review.json
-          dapper_unreviewed_critical_high=$(jq '[
+          dapper_unreviewed_critical_high=$(jq --slurpfile review security/linux-libc-dev-review.json '[
             .[]
             | select(
+                . as $finding |
                 .package != "linux-libc-dev"
+                or .installedVersion != $review[0].package.version
+                or .purl != $review[0].package.purl
+                or ([ $review[0].entries[] | select(.cve == $finding.vulnerabilityId and .severity == $finding.severity) ] | length) != 1
                 or .status != "affected"
                 or .fixedVersion != ""
                 or (.purl | startswith("pkg:deb/ubuntu/linux-libc-dev@") | not)
@@ -150,6 +181,7 @@ jobs:
             "$dapper_secrets" "$dapper_raw_critical" "$dapper_raw_high" "$((dapper_raw_critical + dapper_raw_high))" "$dapper_unreviewed_critical_high" | tee -a evidence/security-summary.txt
           test "$dapper_secrets" -eq 0
           test "$dapper_unreviewed_critical_high" -eq 0
+          test "$(jq '[.Results[]?.Vulnerabilities[]? | select((.FixedVersion // "") != "")] | length' evidence/dapper-security.json)" -eq 0
           python3 - <<'PY'
           import json
           with open('evidence/dapper.cdx.json', encoding='utf-8') as stream:
