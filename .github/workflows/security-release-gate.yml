@@ -64,7 +64,7 @@ jobs:
           sha256sum dist/artifacts/host-provisioner-0.39.13-linux-amd64.tar.xz bin/host-provisioner > evidence/product-artifacts.sha256
           docker run --rm --entrypoint go -v "$PWD:/work:ro" "$DAPPER_IMAGE" \
             version -m /work/bin/host-provisioner > evidence/product-go-version.txt
-          grep -F 'go1.27.4' evidence/product-go-version.txt >/dev/null
+          grep -F 'go1.27.5' evidence/product-go-version.txt >/dev/null
           grep -F $'build\tCGO_ENABLED=0' evidence/product-go-version.txt >/dev/null
 
       - name: Retain two reproducible native archives

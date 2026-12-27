@@ -2,8 +2,8 @@
   "@context": "https://openvex.dev/ns/v0.2.0",
   "@id": "https://github.com/PastureStack/host-provisioner/security/openvex/2026-09-07",
   "author": "PastureStack contributors",
-  "timestamp": "2026-09-07T15:32:00+08:00",
-  "version": 1,
+  "timestamp": "2026-12-27T02:58:23Z",
+  "version": 2,
   "statements": [
     {
       "vulnerability": {
@@ -11,12 +11,12 @@
       },
       "products": [
         {
-          "@id": "pkg:golang/golang.org/x/crypto@v0.59.0"
+          "@id": "pkg:golang/golang.org/x/crypto@v0.60.0"
         }
       ],
       "status": "not_affected",
       "justification": "vulnerable_code_not_present",
-      "impact_statement": "GO-2026-5932 is limited to the discontinued golang.org/x/crypto/openpgp package. Host Provisioner imports only maintained x/crypto primitives used by SSH; the complete vendored package graph contains no openpgp package. Govulncheck reports no imported-package or reachable-code finding."
+      "impact_statement": "Applies only to the Linux amd64 Host Provisioner build with the pinned vendor tree. The release dependency list for the netgo and osusergo build tags and the vendored source tree both exclude golang.org/x/crypto/openpgp and its subpackages. See https://pkg.go.dev/vuln/GO-2026-5932."
     }
   ]
 }
