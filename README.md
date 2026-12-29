@@ -33,7 +33,7 @@ Dependencies are locked by `go.mod` and `go.sum`, and builds use the checked-in 
 
 The build container does not receive the host Docker socket. For this recipe, build with `VERSION_OVERRIDE=v0.39.14` and `SOURCE_DATE_EPOCH=0`; packaging produces the deterministic asset `host-provisioner-0.39.14-linux-amd64.tar.xz`. Source changes alone are not publication proof: verify the official release assets and their SHA-256. Component publication and matching Server acceptance are separate evidence boundaries. The archive contains the executable, root license, origin record, and preserved bundled-dependency legal files. PastureStack Server downloads published assets from their versioned GitHub Release and verifies the new SHA-256 digest before installation. Users do not need to host a package mirror.
 
-The build-only Ubuntu snapshot is fixed at `20261010T200000Z`, with kernel headers `7.0.0-38.38` and OpenSSL `3.5.5-1ubuntu3.7`. CI builds and scans that container separately from the static product executable; available upstream fixes must pass the existing security gate rather than be classified as pending vendor fixes.
+The Ubuntu 26.04 builder installs signed updates from the `20261228T000000Z` snapshot after bootstrapping. Check `ubuntu-current-security.lock` for the final package versions. The builder verifies that no packages were added or removed. Its header review covers only the exact installed `linux-libc-dev` files. Host kernels require their own updates.
 
 See [COMPATIBILITY.md](COMPATIBILITY.md), [SECURITY.md](SECURITY.md), and [ORIGIN.md](ORIGIN.md).
 

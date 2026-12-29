@@ -19,7 +19,7 @@ for checksum in \
   2c418a61d7165d0cde01d9cb05ae025cc41fc75ef6d3f095996bd045ba0945dc \
   8db913e1fa5a694ca6ba7b828bd18c5204e6853ac07fe7ed9c6e1f94e3444d8e \
   7c0b37592f83a629cc22f0c98effa176da9edbd6d77b3f38184a9d0ddc5e0266; do
-  grep -Fq "ADD --checksum=sha256:${checksum} https://security.ubuntu.com/ubuntu/pool/main/c/curl/" Dockerfile.dapper
+  grep -Fq "ADD --checksum=sha256:${checksum} https://snapshot.ubuntu.com/ubuntu/20261101T000000Z/pool/main/c/curl/" Dockerfile.dapper
 done
 grep -Fq 'dpkg -i /tmp/curl.deb /tmp/libcurl3t64-gnutls.deb /tmp/libcurl4t64.deb' Dockerfile.dapper
 grep -Fq 'test "$(dpkg-query -W -f='"'"'${Version}'"'"' "${package}")" = 8.18.0-1ubuntu2.8 || exit 1;' Dockerfile.dapper
@@ -42,6 +42,20 @@ if grep -R -n -E 'GO111MODULE=off|GO15VENDOREXPERIMENT' Dockerfile.dapper .githu
   exit 1
 fi
 go list -mod=vendor -deps ./... >/dev/null
+
+# The root module's version selection can hide stale pins in local replacements.
+net_version=$(go list -mod=vendor -m -f '{{.Version}}' golang.org/x/net)
+test "$net_version" = v0.64.0
+for module in third_party/event-subscriber third_party/go-rancher; do
+  grep -Eq '^[[:space:]]*(require[[:space:]]+)?golang[.]org/x/net[[:space:]]+v0[.]64[.]0([[:space:]]|$)' "$module/go.mod"
+  for suffix in '' '/go.mod'; do
+    ref=$(grep -F "golang.org/x/net ${net_version}${suffix} " go.sum)
+    test -n "$ref"
+    grep -Fxq "$ref" "$module/go.sum"
+  done
+done
+grep -Fq 'UBUNTU_SECURITY_ARCHIVE=https://snapshot.ubuntu.com/ubuntu/20261228T000000Z ' Dockerfile.dapper
+grep -Fxq 'linux-libc-dev=7.0.0-56.56' ubuntu-current-security.lock
 
 crypto_version=$(go list -mod=vendor -m -f '{{.Version}}' golang.org/x/crypto)
 test "$crypto_version" = v0.60.0

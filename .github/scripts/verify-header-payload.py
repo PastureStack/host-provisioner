@@ -7,8 +7,9 @@ def verify(text,package):
  owned={}
  for row in rows[1:]:
   if len(row)!=4 or row[0]!='file' or row[1] in owned:raise ValueError('Missing/duplicate payload')
-  _,path,sha,kind=row
-  if 'ELF' in kind or not (path.startswith('/usr/include/') and path.endswith('.h') or path in ['/usr/share/doc/linux-libc-dev/copyright','/usr/share/doc/linux-libc-dev/changelog.Debian.gz']):raise ValueError('Executable/non-header payload')
+  _,path,sha,magic=row
+  if len(magic)!=8 or any(c not in '0123456789abcdef' for c in magic):raise ValueError('Missing or invalid file prefix')
+  if magic=='7f454c46' or not (path.startswith('/usr/include/') and path.endswith('.h') or path in ['/usr/share/doc/linux-libc-dev/copyright','/usr/share/doc/linux-libc-dev/changelog.Debian.gz']):raise ValueError('Executable/non-header payload')
   if len(sha)!=64 or any(c not in '0123456789abcdef' for c in sha):raise ValueError('Invalid file identity')
   owned[path]=sha
  digest=hashlib.sha256(''.join(p+'\t'+owned[p]+'\n' for p in sorted(owned)).encode()).hexdigest()

@@ -4,9 +4,9 @@ set -eu
 test "$#" -eq 2 || { echo 'usage: security-updates LOCK TRUSTED_CA_BUNDLE' >&2; exit 2; }
 lock=$1
 trusted_ca=$2
-archive=${UBUNTU_SECURITY_ARCHIVE:-https://snapshot.ubuntu.com/ubuntu/20261023T000000Z}
+archive=${UBUNTU_SECURITY_ARCHIVE:-https://snapshot.ubuntu.com/ubuntu/20261228T000000Z}
 case "$archive" in
-    https://snapshot.ubuntu.com/ubuntu/20261023T000000Z|https://archive.ubuntu.com/ubuntu) ;;
+    https://snapshot.ubuntu.com/ubuntu/20261228T000000Z|https://archive.ubuntu.com/ubuntu) ;;
     *) echo "Unsupported Ubuntu security archive" >&2; exit 2 ;;
 esac
 . /etc/os-release
