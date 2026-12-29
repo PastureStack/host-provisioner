@@ -8,7 +8,10 @@ PastureStack is an independent community effort to preserve, audit, and moderniz
 
 ## Project status
 
-This repository maintains the `v0.39.13` recipe based on the preserved upstream `v0.39.4` boundary. Existing Ubuntu 26.04, dependency, driver checksum, jailer, and test maintenance is retained, with the compiler updated to checksum-pinned Go 1.27.4 for Linux/amd64. The official [v0.39.13 release](https://github.com/PastureStack/host-provisioner/releases/tag/v0.39.13) and earlier tags/assets remain immutable; later recipe or documentation commits do not change their producer identity. The build container contains only the tools used by compilation and tests; Docker remains on the outer build runner and is not duplicated inside the container. Product-owned imports, executable names, state defaults, router identities, and operator messages use PastureStack naming. Machine storage is constrained to its configured root and restored configuration archives reject traversal, links, and special files. This component release does not publish the separately maintained machine-driver bundle or deploy Server; complete Server assembly and runtime acceptance remain separate.
+This checkout targets `v0.39.14` with Ubuntu 26.04 and Go 1.27.5 on Linux/amd64.
+It retains the driver checksums and jailer. Install the matching artifact from
+[Releases](https://github.com/PastureStack/host-provisioner/releases) only
+after verifying its signature and checksum.
 
 ## Configuration
 
@@ -28,9 +31,9 @@ make package
 
 Dependencies are locked by `go.mod` and `go.sum`, and builds use the checked-in `vendor/` tree without network access. The machine RPC layer follows the maintained GitLab Docker Machine fork at `v0.16.2-gitlab.52`; only the packages used by Host Provisioner are shipped. The Rancher 1.6 event and API clients are retained as explicit compatibility modules under `third_party/`, so their frozen protocol surface is reviewable without treating abandoned upstream repositories as live package sources.
 
-The build container does not receive the host Docker socket. For this recipe, build with `VERSION_OVERRIDE=v0.39.13` and `SOURCE_DATE_EPOCH=0`; packaging produces the deterministic asset `host-provisioner-0.39.13-linux-amd64.tar.xz`. Source changes alone are not publication proof: verify the official release assets and their SHA-256. Component publication and matching Server acceptance are separate evidence boundaries. The archive contains the executable, root license, origin record, and preserved bundled-dependency legal files. PastureStack Server downloads published assets from their versioned GitHub Release and verifies the new SHA-256 digest before installation. Users do not need to host a package mirror.
+The build container does not receive the host Docker socket. For this recipe, build with `VERSION_OVERRIDE=v0.39.14` and `SOURCE_DATE_EPOCH=0`; packaging produces the deterministic asset `host-provisioner-0.39.14-linux-amd64.tar.xz`. Source changes alone are not publication proof: verify the official release assets and their SHA-256. Component publication and matching Server acceptance are separate evidence boundaries. The archive contains the executable, root license, origin record, and preserved bundled-dependency legal files. PastureStack Server downloads published assets from their versioned GitHub Release and verifies the new SHA-256 digest before installation. Users do not need to host a package mirror.
 
-The build-only Ubuntu snapshot is fixed at `20261010T200000Z`, with kernel headers `7.0.0-38.38` and OpenSSL `3.5.5-1ubuntu3.7`. CI builds and scans that container separately from the static product executable; available upstream fixes must pass the existing security gate rather than be classified as pending vendor fixes.
+The Ubuntu 26.04 builder installs signed updates from the `20261228T000000Z` snapshot after bootstrapping. Check `ubuntu-current-security.lock` for the final package versions. The builder verifies that no packages were added or removed. Its header review covers only the exact installed `linux-libc-dev` files. Host kernels require their own updates.
 
 See [COMPATIBILITY.md](COMPATIBILITY.md), [SECURITY.md](SECURITY.md), and [ORIGIN.md](ORIGIN.md).
 

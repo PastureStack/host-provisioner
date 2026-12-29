@@ -1,9 +1,19 @@
 #!/bin/bash
-set -e
+set -euo pipefail
 
-cd $(dirname $0)/..
+cd "$(dirname "$0")/.."
 
 echo Running tests
 
 CGO_ENABLED=1 go test -race -cover -tags=test ./...
-CGO_ENABLED=1 go test -race -timeout 30s ./vendor/golang.org/x/crypto/ssh -run TestPastureStack
+
+# Vendoring can silently remove package tests. Reject a successful empty selection.
+results=$(mktemp)
+trap 'rm -f "$results"' EXIT
+CGO_ENABLED=1 go test -race -count=1 -v -timeout 30s ./vendor/golang.org/x/crypto/ssh -run '^TestPastureStack' | tee "$results"
+for name in TestPastureStackUndecidedChannelDropsTraffic TestPastureStackEstablishedChannelRejectsUnexpectedMessages; do
+  if ! grep -Fq -- "--- PASS: $name (" "$results"; then
+    echo "Required regression test missing or skipped: $name" >&2
+    exit 1
+  fi
+done
